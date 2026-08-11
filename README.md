@@ -66,13 +66,13 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 
 ### 💻 Technical Certifications
 
-- [Advanced Backend & Microservices Development](./certificates/advanced-backend-microservices.pdf)
-- [Java Foundation Certificate](./certificates/java-foundation.pdf)
-- [Java SE Certificate](./certificates/java-se.pdf)
+- [Advanced Backend & Microservices Development](./Advanced%20Backend%20%26%20Microservices%20Development.jpg)
+- [Java Foundation Certificate](./Java%20Foundation%20Certificate.jpg)
+- [Java SE Certificate](./Java%20SE%20Certificate.jpg)
 
 ### 🌍 Language Certifications
 
-- [English — IELTS 7.0 + German — B2](./certificates/language-certifications.pdf)
+- [English — IELTS 7.0 + German — B2](./Language%20Certifications.pdf)
 
 ## 🌍 About Me
 - Software Engineering student  
