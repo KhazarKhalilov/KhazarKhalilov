@@ -75,7 +75,7 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 - [English — IELTS 7.0 + German — B2](./Language%20Certifications.pdf)
 
 ## 🌍 About Me
-- Software Engineering student  
+- Computer science student  
 - Focused on **Frontend & Full-Stack development**
 - Enjoy structured learning and hands-on projects  
 - Always improving, one project at a time  
@@ -89,3 +89,4 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 ---
 
 ⭐ Feel free to explore my repositories and follow my journey.
+p.s. Working on data analytics rn.
