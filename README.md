@@ -53,7 +53,7 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 
 ---
 
-## 📚 Currently Learning
+## 📚 Learning
 - Advanced React & Next.js patterns  
 - State management and data-fetching strategies  
 - Frontend architecture & scalability  
@@ -61,6 +61,21 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 - Real-world frontend engineering workflows  
 
 ---
+
+## 📜 Certifications
+
+### 💻 Technical
+
+- **Advanced Backend & Microservices Development**
+- **Java Foundation Certificate**
+- **Java SE Certificate**
+
+### 🌍 Languages
+
+- **English** — IELTS 7.0
+- **German** — B2
+
+[View Language Certificates](./certificates/language-certificates.pdf)
 
 ## 🌍 About Me
 - Software Engineering student  
