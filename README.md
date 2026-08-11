@@ -88,5 +88,5 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 
 ---
 
-⭐ Feel free to explore my repositories and follow my journey.
-\p.s. Working on data analytics rn.
+⭐ Feel free to explore my repositories and follow my journey.\
+p.s. Working on data analytics rn.
