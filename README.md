@@ -6,7 +6,7 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 
 ---
 
-## 🚀 What I Do
+## What I Do
 - Build modern, responsive web applications using **React & TypeScript**
 - Design reusable, **component-based architectures**
 - Implement routing, data fetching, and state management
@@ -74,7 +74,7 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 
 - [English — IELTS 7.0 + German — B2](./Language%20Certifications.pdf)
 
-## 🌍 About Me
+## About Me
 - Computer science student  
 - Focused on **Frontend & Full-Stack development**
 - Enjoy structured learning and hands-on projects  
@@ -82,11 +82,11 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 - GitHub: **@KhazarKhalilov**
 - Email: `khazarkhalilov777@gmail.com`
 
 ---
 
-⭐ Feel free to explore my repositories and follow my journey.\
+Feel free to explore my repositories and follow my journey.\
 p.s. Working on data analytics rn.
