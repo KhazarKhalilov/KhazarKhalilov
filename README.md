@@ -1,64 +1,130 @@
-# Hi, I'm Khazar Khalilov 👋
 
-I'm a **Computer Science student** and aspiring **Frontend Developer**, focused on building **scalable, real-world web applications** with modern frontend technologies.
+# Hi, I'm Khazar Khalilov 
 
-I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning complex requirements into clean, user-friendly interfaces inspired by platforms like **Airbnb** and **Spotify**.
+I'm a **Computer Science student** currently focused on **Data Analytics**, with additional interests in **Backend Development** and **Frontend Development**.
+
+My primary focus is developing practical data analysis skills, working with Python, exploring datasets, extracting meaningful insights, and building data-driven solutions. Alongside analytics, I have a background in backend development and an interest in creating modern web applications.
 
 ---
 
 ## What I Do
-- Build modern, responsive web applications using **React & TypeScript**
-- Design reusable, **component-based architectures**
-- Implement routing, data fetching, and state management
-- Develop **real-world inspired UIs** (Airbnb-style, Spotify-style)
-- Write clean, readable, and maintainable code
+
+- Perform data analysis and exploratory data analysis (EDA).
+- Clean, manipulate, and interpret datasets using Python.
+- Apply statistical methods to discover patterns and insights.
+- Create data visualizations and analytical reports.
+- Explore machine learning algorithms and predictive modeling.
+- Develop backend applications and work with APIs.
+- Build responsive, component-based frontend applications.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### **Frontend**
-- React  
-- TypeScript / JavaScript (ES6+)  
-- Next.js (App Router – learning & using)  
-- HTML5, CSS3, Tailwind CSS  
+### 📊 Data Analytics (Primary Focus)
 
-### **Data & APIs**
-- REST APIs  
-- Axios, TanStack Query (learning)  
+- Python
+- NumPy
+- Pandas
+- Matplotlib & Seaborn
+- Descriptive & Inferential Statistics
+- Hypothesis Testing
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Manipulation
+- Data Visualization
+- Machine Learning (Scikit-learn concepts)
+- Supervised & Unsupervised Learning
+- K-Nearest Neighbors, Linear Regression
+- Decision Trees & Random Forest
+- K-Means Clustering & PCA
 
-### **UI / UX**
-- Responsive design  
-- Component-driven UI  
-- Design-system thinking  
+### ⚙️ Backend Development (Secondary Focus)
 
-### **Tools**
-- Git & GitHub  
-- npm  
-- VS Code  
+- Java
+- REST APIs
+- Backend Architecture
+- Microservices
+- SQL & Database Fundamentals
+
+### 💻 Frontend Development (Third Focus)
+
+- React
+- TypeScript / JavaScript (ES6+)
+- Next.js (App Router)
+- HTML5 & CSS3
+- Tailwind CSS
+- Responsive Design
+- Component-Based Architecture
+
+### 🔧 Tools & Environment
+
+- Git & GitHub
+- Jupyter Notebook
+- VS Code
+- npm
+- AI-Assisted Development Tools
+- GitHub Copilot
+- Claude
 
 ---
 
 ## 📌 Featured Projects
-- **Airbnb Experience Platform**  
-  Scalable React application with routing, dynamic listings, booking flow, and clean architecture.
 
-- **Spotify Design System**  
-  Component-based UI with reusable styles and layout patterns.
+### 📊 Data Analytics Projects
 
-- **Type-Safe React / Next.js Projects**  
-  Focused on maintainability, clear structure, and modern best practices.
+- **Exploratory Data Analysis (EDA)**  
+  Exploring datasets, identifying patterns, handling missing values, and extracting meaningful insights.
 
-> More projects coming as I continue building and refining my skills.
+- **Data Cleaning & Transformation**  
+  Using Python and Pandas to clean, manipulate, merge, and prepare datasets for analysis.
+
+- **Statistical Data Analysis**  
+  Applying descriptive statistics, inferential statistics, and hypothesis testing to real-world datasets.
+
+- **Machine Learning Projects**  
+  Experimenting with supervised and unsupervised learning algorithms, including regression, classification, and clustering.
+
+### ⚙️ Backend Projects
+
+- **Java Backend Applications**  
+  ...
+
+- **Backend & Microservices Development**  
+  ...
+
 
 ---
 
-## 📚 Learning
-- Advanced React & Next.js patterns  
-- State management and data-fetching strategies  
-- Frontend architecture & scalability  
-- UI/UX design systems  
-- Real-world frontend engineering workflows  
+## 📚 Currently Learning
+
+### Data Analytics
+
+- Advanced Python for Data Analysis
+- NumPy and Pandas
+- Data Cleaning and Advanced Data Manipulation
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis and Hypothesis Testing
+- Data Visualization with Matplotlib and Seaborn
+- End-to-End Automated Analytics Pipelines
+- Machine Learning Fundamentals
+- AI-Powered Reasoning and Analytics
+- K-Means Clustering and RFM Analysis
+
+### Backend Development
+
+- Advanced Java
+- Backend Architecture
+- Microservices Development
+- REST API Development
+- Database Management
+
+### Frontend Development
+
+- Advanced React and Next.js
+- TypeScript
+- State Management and Data Fetching
+- Frontend Architecture
+- Responsive UI Development
 
 ---
 
@@ -74,19 +140,25 @@ I mainly work with **React, TypeScript, and Next.js**, and I enjoy turning compl
 
 - [English — IELTS 7.0 + German — B2](./Language%20Certifications.pdf)
 
-## About Me
-- Computer science student  
-- Focused on **Frontend & Full-Stack development**
-- Enjoy structured learning and hands-on projects  
-- Always improving, one project at a time  
+---
+
+## 👨‍💻 About Me
+
+- Computer Science student.
+- Currently focused on **Data Analytics and Machine Learning**.
+- Backend Development is my secondary technical focus.
+- Frontend Development is another area I'm exploring.
+- Interested in data-driven problem-solving and software engineering.
+- Enjoy structured learning and hands-on projects.
+- Always looking to expand my knowledge and build practical solutions.
 
 ---
 
-## Connect With Me
-- GitHub: **@KhazarKhalilov**
+## 🤝 Connect With Me
+
+- GitHub: **[@KhazarKhalilov](https://github.com/KhazarKhalilov)**
 - Email: `khazarkhalilov777@gmail.com`
 
 ---
 
-Feel free to explore my repositories and follow my journey.\
-p.s. Working on data analytics rn.
+Feel free to explore my repositories and follow my journey as I continue growing in **Data Analytics, Backend Development, and Software Engineering**.
